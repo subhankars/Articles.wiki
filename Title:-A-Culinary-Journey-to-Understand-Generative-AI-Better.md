@@ -16,7 +16,7 @@ Now, imagine our master chef has access to a secret recipe book that contains sp
 
 **Solving the Limitations of the Base Model:** RAG addresses the base model's knowledge cutoff by enabling access to current information without altering the base model itself.
 
-**Limitations:** The effectiveness of RAG depends on the quality and relevance of the information in the database. Poorly maintained or biased data can compromise the output.
+**Limitations:** The effectiveness of RAG depends on the quality and relevance of the information in the dataset. Poorly maintained or biased data can compromise the output.
 
 **Use Case:** RAG is perfect for scenarios where AI needs to generate content with specific, recent information, like a customer support chatbot providing the latest product details.
 
