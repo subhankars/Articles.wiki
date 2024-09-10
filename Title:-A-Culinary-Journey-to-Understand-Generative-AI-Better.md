@@ -1,4 +1,6 @@
-# Savoring Generative AI: A Culinary Analogy
+# Savoring Generative AI with Culinary Analogy
+
+![image](https://github.com/user-attachments/assets/d3f6691b-73c7-436d-a404-7992dad17e3c)
 
 The term Generative AI is everywhere in the business world these days, accompanied by a plethora of technical terms that can be overwhelming. Concepts like foundation models, Retrieval-Augmented Generation (RAG), fine-tuning, and custom language models might seem like a foreign language, even to tech-savvy individuals.
 
